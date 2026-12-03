@@ -9,8 +9,8 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/Rishi-creator-11/billing-service/internal/billing"
-	"github.com/Rishi-creator-11/billing-service/internal/store"
+	"github.com/rishi-swe/billing-service/internal/billing"
+	"github.com/rishi-swe/billing-service/internal/store"
 )
 
 func errInfo(reason string) *errdetails.ErrorInfo {

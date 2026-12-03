@@ -1,6 +1,6 @@
 package service
 
-import "github.com/Rishi-creator-11/billing-service/internal/billing"
+import "github.com/rishi-swe/billing-service/internal/billing"
 
 // Processor decides whether a payment method can be charged. It stands in for
 // a payment gateway. Implementations used inside a store transaction must be

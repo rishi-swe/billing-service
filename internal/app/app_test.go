@@ -19,11 +19,11 @@ import (
 	"google.golang.org/grpc/reflection/grpc_reflection_v1"
 	"google.golang.org/grpc/status"
 
-	billingv1 "github.com/Rishi-creator-11/billing-service/gen/billing/v1"
-	"github.com/Rishi-creator-11/billing-service/internal/app"
-	"github.com/Rishi-creator-11/billing-service/internal/billing"
-	"github.com/Rishi-creator-11/billing-service/internal/service"
-	"github.com/Rishi-creator-11/billing-service/internal/store/memory"
+	billingv1 "github.com/rishi-swe/billing-service/gen/billing/v1"
+	"github.com/rishi-swe/billing-service/internal/app"
+	"github.com/rishi-swe/billing-service/internal/billing"
+	"github.com/rishi-swe/billing-service/internal/service"
+	"github.com/rishi-swe/billing-service/internal/store/memory"
 )
 
 const apiKey = "test-key"

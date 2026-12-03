@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/Rishi-creator-11/billing-service/internal/store/memory"
+	"github.com/rishi-swe/billing-service/internal/store/memory"
 )
 
 // Measures the service layer on the in-memory store (no network, no disk).

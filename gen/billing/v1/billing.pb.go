@@ -2523,7 +2523,7 @@ const file_billing_v1_billing_proto_rawDesc = "" +
 	"\fRefundCharge\x12\x1f.billing.v1.RefundChargeRequest\x1a .billing.v1.RefundChargeResponse\"*\x82\xd3\xe4\x93\x02$:\x01*\"\x1f/v1/charges/{charge_id}/refunds\x12t\n" +
 	"\tGetLedger\x12\x1c.billing.v1.GetLedgerRequest\x1a\x1d.billing.v1.GetLedgerResponse\"*\x82\xd3\xe4\x93\x02$\x12\"/v1/customers/{customer_id}/ledger\x12x\n" +
 	"\n" +
-	"GetBalance\x12\x1d.billing.v1.GetBalanceRequest\x1a\x1e.billing.v1.GetBalanceResponse\"+\x82\xd3\xe4\x93\x02%\x12#/v1/customers/{customer_id}/balanceBFZDgithub.com/Rishi-creator-11/billing-service/gen/billing/v1;billingv1b\x06proto3"
+	"GetBalance\x12\x1d.billing.v1.GetBalanceRequest\x1a\x1e.billing.v1.GetBalanceResponse\"+\x82\xd3\xe4\x93\x02%\x12#/v1/customers/{customer_id}/balanceB?Z=github.com/rishi-swe/billing-service/gen/billing/v1;billingv1b\x06proto3"
 
 var (
 	file_billing_v1_billing_proto_rawDescOnce sync.Once

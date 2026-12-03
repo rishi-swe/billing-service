@@ -1,4 +1,4 @@
-module github.com/Rishi-creator-11/billing-service
+module github.com/rishi-swe/billing-service
 
 go 1.27.4
 

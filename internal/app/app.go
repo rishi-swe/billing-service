@@ -19,13 +19,13 @@ import (
 	healthpb "google.golang.org/grpc/health/grpc_health_v1"
 	"google.golang.org/grpc/reflection"
 
-	billingv1 "github.com/Rishi-creator-11/billing-service/gen/billing/v1"
-	"github.com/Rishi-creator-11/billing-service/internal/interceptor"
-	"github.com/Rishi-creator-11/billing-service/internal/metrics"
-	"github.com/Rishi-creator-11/billing-service/internal/service"
-	"github.com/Rishi-creator-11/billing-service/internal/store"
-	"github.com/Rishi-creator-11/billing-service/internal/store/memory"
-	"github.com/Rishi-creator-11/billing-service/internal/store/spanner"
+	billingv1 "github.com/rishi-swe/billing-service/gen/billing/v1"
+	"github.com/rishi-swe/billing-service/internal/interceptor"
+	"github.com/rishi-swe/billing-service/internal/metrics"
+	"github.com/rishi-swe/billing-service/internal/service"
+	"github.com/rishi-swe/billing-service/internal/store"
+	"github.com/rishi-swe/billing-service/internal/store/memory"
+	"github.com/rishi-swe/billing-service/internal/store/spanner"
 )
 
 // Server is a running billing service: gRPC, REST gateway and admin listeners.

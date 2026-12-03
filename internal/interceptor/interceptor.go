@@ -20,7 +20,7 @@ import (
 	"google.golang.org/grpc/peer"
 	"google.golang.org/grpc/status"
 
-	"github.com/Rishi-creator-11/billing-service/internal/metrics"
+	"github.com/rishi-swe/billing-service/internal/metrics"
 )
 
 const (

@@ -11,9 +11,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Rishi-creator-11/billing-service/internal/app"
-	"github.com/Rishi-creator-11/billing-service/internal/interceptor"
-	"github.com/Rishi-creator-11/billing-service/internal/telemetry"
+	"github.com/rishi-swe/billing-service/internal/app"
+	"github.com/rishi-swe/billing-service/internal/interceptor"
+	"github.com/rishi-swe/billing-service/internal/telemetry"
 )
 
 func main() {

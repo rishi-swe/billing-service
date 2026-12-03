@@ -16,7 +16,7 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/metadata"
 
-	billingv1 "github.com/Rishi-creator-11/billing-service/gen/billing/v1"
+	billingv1 "github.com/rishi-swe/billing-service/gen/billing/v1"
 )
 
 func main() {

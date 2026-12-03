@@ -9,9 +9,9 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/protobuf/types/known/fieldmaskpb"
 
-	billingv1 "github.com/Rishi-creator-11/billing-service/gen/billing/v1"
-	"github.com/Rishi-creator-11/billing-service/internal/billing"
-	"github.com/Rishi-creator-11/billing-service/internal/store"
+	billingv1 "github.com/rishi-swe/billing-service/gen/billing/v1"
+	"github.com/rishi-swe/billing-service/internal/billing"
+	"github.com/rishi-swe/billing-service/internal/store"
 )
 
 const (

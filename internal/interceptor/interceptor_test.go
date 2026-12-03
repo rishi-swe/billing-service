@@ -12,8 +12,8 @@ import (
 	"google.golang.org/grpc/metadata"
 	"google.golang.org/grpc/status"
 
-	"github.com/Rishi-creator-11/billing-service/internal/metrics"
 	"github.com/prometheus/client_golang/prometheus/testutil"
+	"github.com/rishi-swe/billing-service/internal/metrics"
 )
 
 func ok(context.Context, any) (any, error) { return "ok", nil }

@@ -9,8 +9,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/Rishi-creator-11/billing-service/internal/billing"
-	"github.com/Rishi-creator-11/billing-service/internal/store"
+	"github.com/rishi-swe/billing-service/internal/billing"
+	"github.com/rishi-swe/billing-service/internal/store"
 )
 
 type Store struct {

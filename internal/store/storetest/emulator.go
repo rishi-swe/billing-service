@@ -9,8 +9,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/Rishi-creator-11/billing-service/internal/store"
-	"github.com/Rishi-creator-11/billing-service/internal/store/spanner"
+	"github.com/rishi-swe/billing-service/internal/store"
+	"github.com/rishi-swe/billing-service/internal/store/spanner"
 )
 
 // NewSpanner returns a store on a fresh, uniquely named database in the Cloud

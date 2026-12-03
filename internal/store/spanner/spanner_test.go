@@ -3,8 +3,8 @@ package spanner_test
 import (
 	"testing"
 
-	"github.com/Rishi-creator-11/billing-service/internal/store"
-	"github.com/Rishi-creator-11/billing-service/internal/store/storetest"
+	"github.com/rishi-swe/billing-service/internal/store"
+	"github.com/rishi-swe/billing-service/internal/store/storetest"
 )
 
 // Runs the shared conformance suite against the Cloud Spanner emulator.

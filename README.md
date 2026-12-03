@@ -1,6 +1,6 @@
 # billing-service
 
-[![ci](https://github.com/Rishi-creator-11/billing-service/actions/workflows/ci.yml/badge.svg)](https://github.com/Rishi-creator-11/billing-service/actions/workflows/ci.yml)
+[![ci](https://github.com/rishi-swe/billing-service/actions/workflows/ci.yml/badge.svg)](https://github.com/rishi-swe/billing-service/actions/workflows/ci.yml)
 
 Idempotent subscription billing in Go. gRPC API with a REST gateway, a double-entry ledger, and Cloud Spanner storage, tested against the official Spanner emulator.
 

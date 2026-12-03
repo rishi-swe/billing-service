@@ -13,7 +13,7 @@ import (
 	"google.golang.org/grpc/status"
 	"google.golang.org/protobuf/types/known/fieldmaskpb"
 
-	billingv1 "github.com/Rishi-creator-11/billing-service/gen/billing/v1"
+	billingv1 "github.com/rishi-swe/billing-service/gen/billing/v1"
 )
 
 func mask(paths ...string) *fieldmaskpb.FieldMask { return &fieldmaskpb.FieldMask{Paths: paths} }

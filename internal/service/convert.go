@@ -6,8 +6,8 @@ import (
 
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	billingv1 "github.com/Rishi-creator-11/billing-service/gen/billing/v1"
-	"github.com/Rishi-creator-11/billing-service/internal/billing"
+	billingv1 "github.com/rishi-swe/billing-service/gen/billing/v1"
+	"github.com/rishi-swe/billing-service/internal/billing"
 )
 
 func ts(t time.Time) *timestamppb.Timestamp { return timestamppb.New(t) }
